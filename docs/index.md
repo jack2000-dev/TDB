@@ -1,5 +1,11 @@
 # The Data Bible
 
+!!! info "Archived Reference"
+    This wiki is kept as a frozen reference archive. Active, bite-sized replacements live in:
+
+    - **[B-Tree Index Lab](https://jack2000-dev.github.io/labs/btree/)** — interactive B+Tree splits, point lookups, and range scans
+    - **[jack2000-dev/skills](https://github.com/jack2000-dev/skills)** — installable AI agent skills (`profile-data`, `write-sql`, `sql-tuning`, `chart-selection`, `draft-insight`, `data-analysis-frameworks`) via `npx skills add jack2000-dev/skills`
+
 A searchable wiki for Data Administrator (DBA), Data Engineer (DE), Analytics Engineer (AE), Data Analyst (DA). Along with SQL and Python lecture.
 
 

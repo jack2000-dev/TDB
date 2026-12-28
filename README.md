@@ -1,5 +1,7 @@
 # The Data Bible (TDB)
 
+> **Archived reference:** This wiki is frozen as reference notes. Active replacements live in the [B-Tree Index Lab](https://jack2000-dev.github.io/labs/btree/) and [jack2000-dev/skills](https://github.com/jack2000-dev/skills) (`npx skills add jack2000-dev/skills`).
+
 A knowledge base covering four data roles: database administration, data engineering, analytics engineering, and data analysis.
 
 > Live site: <https://jack2000-dev.github.io/TDB/>
